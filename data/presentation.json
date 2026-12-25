@@ -1,0 +1,573 @@
+{
+  "title": "2026 CODE REWIND",
+  "presenter_name": "Caleb Hodgkin",
+  "event_label": "🎄 Christmas Talent Show • 2026",
+  "snow_enabled": true,
+  "show_talking_points": false,
+  "slides": [
+    {
+      "id": "00_intro",
+      "kind": "hero",
+      "title": "2026 CODE REWIND",
+      "subtitle": "9 Projects. 1 Whole Year of Games, Emulators, Encryption & Apps.",
+      "description": "From published desktop apps and emulated CPUs to dark-web style networking and custom game engines.",
+      "family_hook": "Welcome to my 2026 programming rewind — grab a cookie and ask questions anytime!",
+      "category": "YEAR IN REVIEW",
+      "number_label": "2026",
+      "icon": "🎄",
+      "accent": "#FF4B6E",
+      "accent_secondary": "#FBBF24",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [],
+      "tags": [
+        "9 Projects",
+        "Python",
+        "Games & Engines",
+        "Systems",
+        "Open Source"
+      ],
+      "talking_points": [
+        "Welcome everyone! My talent is programming, so I put together a highlight reel of the coolest things I built in 2026.",
+        "Some of these are games, some are real-world apps people actually use, and a couple are deep technical challenges I did just to see if I could.",
+        "Feel free to jump in with questions as we go — and at the end we can jump back to any project you want to see closer!"
+      ],
+      "media": []
+    },
+    {
+      "id": "00_year_in_numbers",
+      "kind": "stats",
+      "title": "2026 BY THE NUMBERS",
+      "subtitle": "A snapshot of a whole year spent turning ideas into working software.",
+      "description": "Spanning workflow automation, low-level hardware emulation, privacy networking, open-source publishing, game modding, and custom game engine architecture.",
+      "family_hook": "",
+      "category": "2026 WRAPPED",
+      "number_label": "STATS",
+      "icon": "📊",
+      "accent": "#38BDF8",
+      "accent_secondary": "#A855F7",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "9",
+          "label": "Major Projects Built"
+        },
+        {
+          "value": "3+ MB",
+          "label": "Code Written"
+        },
+        {
+          "value": "500+",
+          "label": "Total App Downloads (Est.)"
+        },
+        {
+          "value": "11th / 25",
+          "label": "PyWeek 42 Game Jam Finish"
+        }
+      ],
+      "tags": [
+        "Automation",
+        "Low-Level Systems",
+        "Privacy",
+        "Desktop Apps",
+        "Game Engines",
+        "3D Graphics",
+        "Game Modding",
+        "RTS AI"
+      ],
+      "talking_points": [
+        "Here is the quick bird's-eye view before we dive into demos and screenshots.",
+        "Highlight the variety: paid client work, a published Microsoft Store app, a custom game engine, and low-level computer science experiments."
+      ],
+      "media": []
+    },
+    {
+      "id": "01_foreclosure_data_tool",
+      "kind": "project",
+      "title": "Foreclosure-Data Tool",
+      "subtitle": "Automated daily web scraper & filterable data dashboard",
+      "description": "A Selenium-powered web scraper that gathers foreclosure listings from multiple websites every single day, then cleans and presents them in an interactive Streamlit web app for instant filtering and export. Built as a paid tool for a local company.",
+      "family_hook": "Instead of someone spending hours clicking through websites every morning, this program gathers everything automatically and hands them a clean spreadsheet.",
+      "category": "PAID CLIENT SOFTWARE",
+      "number_label": "01",
+      "icon": "🏢",
+      "accent": "#10B981",
+      "accent_secondary": "#38BDF8",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "Daily",
+          "label": "Automated Collection"
+        },
+        {
+          "value": "Multi-Site",
+          "label": "Unified Data Feed"
+        },
+        {
+          "value": "Paid",
+          "label": "Local Client Product"
+        }
+      ],
+      "tags": [
+        "Python",
+        "Selenium",
+        "Streamlit",
+        "Data Automation"
+      ],
+      "talking_points": [
+        "Kick off with a real-world business project — someone actually paid me to build this!",
+        "Explain how Selenium drives a real browser automatically to collect data from multiple sites.",
+        "Fun fact: the presentation you're watching right now is built with Streamlit too!"
+      ],
+      "media": [
+        {
+          "filename": "Foreclosure-Data-Tool.png",
+          "kind": "image",
+          "caption": "Foreclosure Data Tool",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "02_cpu_emulator",
+      "kind": "project",
+      "title": "CPU EMULATOR",
+      "subtitle": "A 16-bit virtual processor with a 32×32 display & custom assembler",
+      "description": "A 16-bit CPU emulator written in a mix of Python and Cython, featuring a virtual 32×32 pixel screen. It has a throughput of 85.3 MOPS on a Q12 MAC test placing it on par with CPUs from the mid 1990s.  It can be programmed directly in raw hexadecimal, a custom assembly language compiled down to hex, or an abstracted low-level procedural programming language called APL.",
+      "family_hook": "I built a tiny working computer inside software complete with its own screen and a custom programming language.",
+      "category": "LOW-LEVEL SYSTEMS",
+      "number_label": "02",
+      "icon": "🖥️",
+      "accent": "#06B6D4",
+      "accent_secondary": "#6366F1",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "342 Million",
+          "label": "Average Instructions Per Second"
+        },
+        {
+          "value": "16-Bit",
+          "label": "Custom Architecture"
+        },
+        {
+          "value": "32 × 32",
+          "label": "Pixel Screen"
+        }
+      ],
+      "tags": [
+        "Python",
+        "16-Bit CPU",
+        "Assembly Compiler",
+        "Hexadecimal"
+      ],
+      "talking_points": [
+        "Explain what a CPU actually does: millions of tiny math and memory steps per second.",
+        "Show how human-readable assembly code compiles down into raw hexadecimal numbers.",
+        "Getting 2 million operations per second out of Python took serious optimization."
+      ],
+      "media": [
+        {
+          "filename": "CPU-Emulator.mp4",
+          "kind": "video",
+          "caption": "Cpu Emulator",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "03_localtor",
+      "kind": "project",
+      "title": "LocalTor",
+      "subtitle": "Onion-routed encrypted messaging on your local network",
+      "description": "A messaging tool that lets devices on a local network exchange encrypted messages using the Tor Protocol (the same protocol used by the dark web) to wrap each message in multiple layers of encryption and bouncing it through intermediate nodes so traffic is untraceable.",
+      "family_hook": "Like sealing a secret note inside three locked envelopes and passing it through three friends.  Each friend only knows who to hand it to next, never the full path.",
+      "category": "PRIVACY & NETWORKING",
+      "number_label": "03",
+      "icon": "🧅",
+      "accent": "#A855F7",
+      "accent_secondary": "#EC4899",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "Layered",
+          "label": "Onion Encryption"
+        },
+        {
+          "value": "Multi-Hop",
+          "label": "Node Relay Routing"
+        },
+        {
+          "value": "Untraceable",
+          "label": "Same Core Idea as Tor"
+        }
+      ],
+      "tags": [
+        "Python",
+        "Tor Protocol",
+        "Cryptography",
+        "LAN Networking"
+      ],
+      "talking_points": [
+        "Explain 'onion routing' using the nested-envelopes analogy — families love this one.",
+        "Mention it implements the same core privacy protocol that powers the Tor network / dark web, built locally to learn how it really works."
+      ],
+      "media": [
+        {
+          "filename": "LocalTor.mp4",
+          "kind": "video",
+          "caption": "Localtor",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "04_conlang_dictionary",
+      "kind": "project",
+      "title": "Conlang Dictionary",
+      "subtitle": "Complete desktop suite for inventing & documenting fictional languages",
+      "description": "A comprehensive open-source desktop application built with PySide6 offering a full suite of tools for creating, organizing, and documenting constructed languages. Published on both the Microsoft Store and GitHub.",
+      "family_hook": "Think J.R.R. Tolkien inventing Elvish or Klingon from Star Trek. This is a full studio app for language creators, and hundreds of real people around the world have downloaded it!",
+      "category": "OPEN-SOURCE DESKTOP APP",
+      "number_label": "04",
+      "icon": "📖",
+      "accent": "#F59E0B",
+      "accent_secondary": "#EF4444",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "453",
+          "label": "Microsoft Store Downloads"
+        },
+        {
+          "value": "9 ★",
+          "label": "GitHub Stars (~50+ DLs)"
+        },
+        {
+          "value": "Open Source",
+          "label": "PySide6 Desktop App"
+        }
+      ],
+      "tags": [
+        "Python",
+        "PySide6",
+        "Microsoft Store",
+        "Open Source"
+      ],
+      "talking_points": [
+        "Explain what a 'conlang' (constructed language) is — like Klingon, Elvish, or Dothraki.",
+        "Highlight the milestone of shipping a real desktop app to the Microsoft Store and getting 453+ downloads from strangers online."
+      ],
+      "media": [
+        {
+          "filename": "ConlangDictionary.mp4",
+          "kind": "video",
+          "caption": "Conlangdictionary",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "05_pyxgame",
+      "kind": "project",
+      "title": "PyxGame",
+      "subtitle": "Custom Python game framework with a Cython-accelerated physics engine",
+      "description": "A custom game development framework combining a minimalist Pyxel-inspired wrapper around Pygame-CE, a Cython-optimized physics engine for C-like speed, and project scaffolding and management tools to speed up game development.",
+      "family_hook": "Instead of just making games, I built my own game-making toolkit from scratch, then used it to make two of my biggest games this year.",
+      "category": "GAME ENGINE & FRAMEWORK",
+      "number_label": "05",
+      "icon": "⚙️",
+      "accent": "#EC4899",
+      "accent_secondary": "#8B5CF6",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "Cython",
+          "label": "High-Speed Physics"
+        },
+        {
+          "value": "Pygame-CE",
+          "label": "Pyxel-Style Wrapper"
+        },
+        {
+          "value": "v1 → v2",
+          "label": "Powers 2 Full Games"
+        }
+      ],
+      "tags": [
+        "Python",
+        "Pygame-CE",
+        "Cython",
+        "Physics Engine"
+      ],
+      "talking_points": [
+        "Bridge into the gaming chapter of the presentation!",
+        "Explain Cython simply: it turns Python physics math into compiled C code so the game runs buttery smooth.",
+        "Point out that PyxGame 1.0 powered Dead Seconds and PyxGame 2.0 powered Strategic Air Command."
+      ],
+      "media": [
+        {
+          "filename": "PyxGame.mp4",
+          "kind": "video",
+          "caption": "Pyxgame",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "06_dead_seconds",
+      "kind": "project",
+      "title": "Dead Seconds",
+      "subtitle": "A 3D shooter built in 7 days with a custom from-scratch 3D renderer",
+      "description": "A fast-paced 3D shooter created for the PyWeek 42 Game Jam where the time limit is also your heath.  It was made using PyxGame 1.0 and a completely custom 3D renderer written from scratch. Placed 11th out of 25 final submissions with a strong 3.6 / 5 overall score.",
+      "family_hook": "I had just one week to make a complete start to finish game from scratch!",
+      "category": "PYWEEK 42 GAME JAM",
+      "number_label": "06",
+      "icon": "🎯",
+      "accent": "#F43F5E",
+      "accent_secondary": "#FB923C",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "11th / 25",
+          "label": "PyWeek 42 Ranking"
+        },
+        {
+          "value": "3.6 / 5",
+          "label": "Community Jam Score"
+        },
+        {
+          "value": "From Scratch",
+          "label": "Custom 3D Renderer"
+        }
+      ],
+      "tags": [
+        "PyxGame 1.0",
+        "Custom 3D Renderer",
+        "PyWeek 42",
+        "Game Jam"
+      ],
+      "talking_points": [
+        "Explain what a Game Jam is: a timed competition where you build a full playable game from scratch in a week.",
+        "Highlight writing a custom 3D renderer — turning 3D math coordinates into pixels on screen by hand.",
+        "Play gameplay footage and talk about what went into scoring 11th out of 25."
+      ],
+      "media": [
+        {
+          "filename": "Dead_Seconds.mp4",
+          "kind": "video",
+          "caption": "Dead Seconds",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "07_nuclear_option_vws_mod",
+      "kind": "project",
+      "title": "Nuclear Option VWS Mod",
+      "subtitle": "Real-time cockpit Voice Warning System for combat flight sim",
+      "description": "A Voice Warning System (VWS) mod for the flight combat game Nuclear Option. It monitors the battlefield in real time and delivers spoken cockpit callouts for enemy aircraft positions, nearby threats, incoming missiles, and evasion tactics.",
+      "family_hook": "Like having a second person watching the map and telling you where enemy planes and missiles are coming from and how to dodge them.",
+      "category": "GAME MODDING & AUDIO",
+      "number_label": "07",
+      "icon": "✈️",
+      "accent": "#22C55E",
+      "accent_secondary": "#14B8A6",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "Real-Time",
+          "label": "Threat Awareness"
+        },
+        {
+          "value": "Voice",
+          "label": "Cockpit Callouts"
+        },
+        {
+          "value": "Tactical",
+          "label": "Evasion Guidance"
+        }
+      ],
+      "tags": [
+        "Game Modding",
+        "Audio Callouts",
+        "Nuclear Option",
+        "Flight Sim"
+      ],
+      "talking_points": [
+        "Great spot to play an audio clip or video with sound so the family can hear the cockpit voice warnings!",
+        "Explain how modding means hooking into an existing commercial game to add brand-new features."
+      ],
+      "media": [
+        {
+          "filename": "NO_VWS_Mod.mp4",
+          "kind": "video",
+          "caption": "No Vws Mod",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "08_ns_guns",
+      "kind": "project",
+      "title": "NS Guns",
+      "subtitle": "Component-level firearm creation tool for geopolitical RP",
+      "description": "A desktop design utility built with Tkinter for engineering fictional near-future firearms down to individual components. Created specifically for the Mitteleuropa NationStates geopolitical roleplay community.",
+      "family_hook": "A custom app built for an online world-building community so players can design consistent firearms piece by piece.",
+      "category": "DESKTOP DESIGN TOOL",
+      "number_label": "08",
+      "icon": "🔧",
+      "accent": "#60A5FA",
+      "accent_secondary": "#94A3B8",
+      "enabled": true,
+      "media_layout": "grid",
+      "stats": [
+        {
+          "value": "Modular",
+          "label": "Component-Level Design"
+        },
+        {
+          "value": "Tkinter",
+          "label": "Native Desktop GUI"
+        },
+        {
+          "value": "Community",
+          "label": "Mitteleuropa RP"
+        }
+      ],
+      "tags": [
+        "Python",
+        "Tkinter",
+        "Worldbuilding",
+        "NationStates"
+      ],
+      "talking_points": [
+        "Briefly explain NationStates: a collaborative geopolitical worldbuilding & roleplay community.",
+        "Show how building specialized tools for a niche community makes the whole group's game way cooler."
+      ],
+      "media": [
+        {
+          "filename": "2026-12-21.png",
+          "kind": "image",
+          "caption": "2026 12 21",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        },
+        {
+          "filename": "2026-12-21_1.png",
+          "kind": "image",
+          "caption": "2026 12 21 1",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        },
+        {
+          "filename": "2026-12-21_2.png",
+          "kind": "image",
+          "caption": "2026 12 21 2",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "09_strategic_air_command",
+      "kind": "project",
+      "title": "Strategic Air Command",
+      "subtitle": "Air, land, & sea RTS with autonomous AI units and a full map editor",
+      "description": "A 2D Real-Time Strategy game inspired by Nuclear Option and built with PyxGame 2.0. Command high-level strategy while AI-controlled air, ground, and naval units battle for control of the map. Complete with a full built-in map editor.",
+      "family_hook": "In the game you act as the general setting strategy while smart AI squads fight it out across maps you can design yourself.",
+      "category": "2D REAL-TIME STRATEGY",
+      "number_label": "09",
+      "icon": "🗺️",
+      "accent": "#6366F1",
+      "accent_secondary": "#FBBF24",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [
+        {
+          "value": "3 Domains",
+          "label": "Air • Ground • Naval"
+        },
+        {
+          "value": "AI Units",
+          "label": "Autonomous Combat"
+        },
+        {
+          "value": "Map Editor",
+          "label": "Full Built-In Suite"
+        }
+      ],
+      "tags": [
+        "PyxGame 2.0",
+        "2D RTS",
+        "Game AI",
+        "Map Editor"
+      ],
+      "talking_points": [
+        "Awesome grand-finale project because it brings everything together: PyxGame 2.0, Nuclear Option inspiration, AI systems, and editor tooling!",
+        "Demo the battlefield chaos and/or show how fast you can paint a custom scenario in the map editor."
+      ],
+      "media": [
+        {
+          "filename": "SAC.mp4",
+          "kind": "video",
+          "caption": "SAC",
+          "autoplay": false,
+          "loop": false,
+          "muted": false
+        }
+      ]
+    },
+    {
+      "id": "10_finale",
+      "kind": "finale",
+      "title": "THAT'S A WRAP ON 2026!",
+      "subtitle": "",
+      "description": "Thanks for watching my 2026 programming rewind!",
+      "family_hook": "",
+      "category": "2026 WRAPPED • LIVE Q&A",
+      "number_label": "Q&A",
+      "icon": "🚀",
+      "accent": "#FF4B6E",
+      "accent_secondary": "#38BDF8",
+      "enabled": true,
+      "media_layout": "stage",
+      "stats": [],
+      "tags": [
+        "Ask Me Anything",
+        "Live Demos",
+        "Merry Christmas 2026"
+      ],
+      "talking_points": [
+        "Thank everyone and open the floor to questions!",
+        "Use the interactive project wall below to jump straight back to any slide someone asks about."
+      ],
+      "media": []
+    }
+  ]
+}
