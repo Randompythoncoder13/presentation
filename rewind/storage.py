@@ -58,16 +58,29 @@ def slide_media_dir(slide_id: str) -> Path:
 
 
 def ensure_media_dirs(config: PresentationConfig) -> None:
-    DATA_DIR.mkdir(parents=True, exist_ok=True)
-    MEDIA_ROOT.mkdir(parents=True, exist_ok=True)
-    for slide in config.slides:
-        slide_media_dir(slide.id).mkdir(parents=True, exist_ok=True)
+    try:
+        DATA_DIR.mkdir(parents=True, exist_ok=True)
+        MEDIA_ROOT.mkdir(parents=True, exist_ok=True)
+        for slide in config.slides:
+            slide_media_dir(slide.id).mkdir(parents=True, exist_ok=True)
+    except OSError:
+        pass
 
 
-def sync_slide_media(slide: Slide) -> bool:
+def sync_slide_media(slide: Slide, create_dirs: bool = False) -> bool:
     """Sync slide.media with files present on disk in media/<slide.id>/."""
     folder = slide_media_dir(slide.id)
-    folder.mkdir(parents=True, exist_ok=True)
+    if create_dirs:
+        try:
+            folder.mkdir(parents=True, exist_ok=True)
+        except OSError:
+            pass
+
+    if not folder.exists():
+        if slide.media:
+            slide.media = []
+            return True
+        return False
 
     disk_files = {
         p.name: classify_media_kind(p)
@@ -105,11 +118,12 @@ def sync_slide_media(slide: Slide) -> bool:
     return changed
 
 
-def sync_all_media(config: PresentationConfig) -> bool:
-    ensure_media_dirs(config)
+def sync_all_media(config: PresentationConfig, create_dirs: bool = False) -> bool:
+    if create_dirs:
+        ensure_media_dirs(config)
     changed = False
     for slide in config.slides:
-        if sync_slide_media(slide):
+        if sync_slide_media(slide, create_dirs=create_dirs):
             changed = True
     return changed
 
@@ -126,17 +140,20 @@ def load_presentation() -> PresentationConfig:
         config = create_default_presentation()
         save_presentation(config)
 
-    if sync_all_media(config):
+    if sync_all_media(config, create_dirs=False):
         save_presentation(config)
     return config
 
 
 def save_presentation(config: PresentationConfig) -> None:
     ensure_media_dirs(config)
-    DATA_FILE.write_text(
-        json.dumps(config.to_dict(), indent=2, ensure_ascii=False),
-        encoding="utf-8",
-    )
+    try:
+        DATA_FILE.write_text(
+            json.dumps(config.to_dict(), indent=2, ensure_ascii=False),
+            encoding="utf-8",
+        )
+    except OSError:
+        pass
 
 
 def reset_presentation_to_default() -> PresentationConfig:
